@@ -1,0 +1,5 @@
+package com.resolvenow.notification.repo;
+
+public interface NotificationRepository {
+
+}

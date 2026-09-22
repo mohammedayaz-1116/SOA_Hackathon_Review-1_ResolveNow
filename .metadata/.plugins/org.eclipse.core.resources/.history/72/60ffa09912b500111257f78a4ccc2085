@@ -1,0 +1,5 @@
+package com.resolvenow.auth.controller;
+
+public class AuthController {
+
+}

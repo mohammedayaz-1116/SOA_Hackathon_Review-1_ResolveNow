@@ -1,0 +1,5 @@
+package com.resolvenow.gateway.security;
+
+public class JwtGlobalFilter {
+
+}

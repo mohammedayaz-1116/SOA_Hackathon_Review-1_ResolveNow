@@ -1,0 +1,5 @@
+package com.resolvenow.auth.service;
+
+public class JwtService {
+
+}

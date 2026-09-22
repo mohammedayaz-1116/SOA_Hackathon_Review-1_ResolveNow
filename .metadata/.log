@@ -1,0 +1,207 @@
+!SESSION 2026-09-21 13:53:50.077 -----------------------------------------------
+eclipse.buildId=4.38.0.202512052019
+java.version=25.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.springtools
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.springtools
+
+This is a continuation of log file C:\Users\HP\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\SOA Project\.metadata\.bak_0.log
+Created Time: 2026-09-21 13:54:20.205
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-09-21 13:54:20.205
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\HP'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui.workbench 4 0 2026-09-21 13:54:20.862
+!MESSAGE Failed to obtain 'WinDefend' service state
+!STACK 0
+java.io.IOException: Process timed-out and it was attempted to forcefully terminate it
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runProcess(WindowsDefenderConfigurator.java:395)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runPowershell(WindowsDefenderConfigurator.java:369)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.isWindowsDefenderServiceRunning(WindowsDefenderConfigurator.java:302)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runExclusionCheck(WindowsDefenderConfigurator.java:159)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.lambda$0(WindowsDefenderConfigurator.java:106)
+	at org.eclipse.core.runtime.jobs.Job$2.run(Job.java:187)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:39.389
+!MESSAGE 13:54:39.388 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:39.456
+!MESSAGE 13:54:39.418 [Simple-Language-Server main thread] INFO  o.s.i.v.b.jdt.ls.JdtLsProjectCache - INIT CLASSPATH LISTENER enableClasspath=true
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:39.942
+!MESSAGE 13:54:39.463 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:39.955
+!MESSAGE 13:54:39.951 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: auth-service - no. of files: 0
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:39.964
+!MESSAGE 13:54:39.961 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - project created event: complaint-service
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:39.969
+!MESSAGE 13:54:39.967 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files used cached data: auth-service - no. of cached symbols retrieved: 0
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.072
+!MESSAGE 13:54:40.072 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files used cached data: auth-service - no. of cached symbols retrieved: 21
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.089
+!MESSAGE 13:54:40.081 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - reconciling stats - timer: 0
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.161
+!MESSAGE 13:54:40.153 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: assignment-service - no. of files: 0
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.232
+!MESSAGE 13:54:40.229 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files restored cached dependency data: 0 - no. of cached dependencies: {}
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.301
+!MESSAGE 13:54:40.239 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: complaint-service took ms: 8
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.310
+!MESSAGE 13:54:40.310 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files used cached data: eureka-server - no. of cached symbols retrieved: 0
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.371
+!MESSAGE 13:54:40.371 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files used cached data: eureka-server - no. of cached symbols retrieved: 2
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.381
+!MESSAGE 13:54:40.378 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: notification-service took ms: 6
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:40.455
+!MESSAGE 13:54:40.453 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files restored cached dependency data: 0 - no. of cached dependencies: {}
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:41.957
+!MESSAGE 13:54:40.461 [Project-Reconciler-1] INFO  o.s.i.v.boot.app.RestTemplateFactory - Env var https_proxy: null
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:42.336
+!MESSAGE 13:54:42.335 [Project-Reconciler-1] INFO  o.s.i.v.b.v.BootVersionValidationEngine - validating Spring Boot version on project: assignment-service done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:42.338
+!MESSAGE 13:54:42.337 [Project-Reconciler-1] INFO  o.s.i.v.b.v.BootVersionValidationEngine - validating Spring Boot version on project: eureka-server done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:46.574
+!MESSAGE 13:54:46.573 [Reconciler-1] INFO  o.s.i.v.b.m.SpringPropertiesIndexManager - Indexing Spring Boot Properties for auth-service DONE
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:46.574
+!MESSAGE 13:54:46.573 [Reconciler-1] INFO  o.s.i.v.b.m.SpringPropertiesIndexManager - Indexed 949 properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:54:57.322
+!MESSAGE 13:54:57.321 [pool-7-thread-1] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorService - refresh process: service:jmx:rmi:///jndi/rmi://127.0.0.1:60466/jmxrmi
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:55:08.238
+!MESSAGE 13:55:08.238 [pool-14-thread-1] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - Creating RemoteStringBootApp: RemoteBootAppData [jmxurl=service:jmx:rmi:///jndi/rmi://127.0.0.1:60480/jmxrmi, host=127.0.0.1, urlScheme=http, port=null, manualConnect=false, keepChecking=true, processId=33088, processName=com.resolvenow.notification.NotificationServiceApplication. projectName=notification-service]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:55:08.239
+!MESSAGE 13:55:08.238 [pool-14-thread-1] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorService - connect to process: service:jmx:rmi:///jndi/rmi://127.0.0.1:60480/jmxrmi
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:55:17.769
+!MESSAGE 13:55:17.768 [pool-7-thread-3] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorService - refresh process: service:jmx:rmi:///jndi/rmi://127.0.0.1:60505/jmxrmi
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 13:55:55.681
+!MESSAGE 13:55:55.679 [pool-14-thread-1] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:38.633
+!MESSAGE 14:14:53.982 [pool-3-thread-6] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - hover computation done in 9ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:38.649
+!MESSAGE 14:39:38.637 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/ComplaintServiceApplication.java
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-09-21 14:39:39.368
+!MESSAGE Timed out after waiting for 300ms for semantic tokens from Language Servers
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1981)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2116)
+	at org.eclipse.lsp4e.jdt.LSJavaSemanticTokensProvider.computeSemanticTokens(LSJavaSemanticTokensProvider.java:68)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.getContributedSemanticTokens(SemanticHighlightingReconciler.java:423)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:470)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.reconciled(CompilationUnitEditor.java:1674)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconciled(JavaReconcilingStrategy.java:228)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconciled(JavaCompositeReconcilingStrategy.java:171)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.initialReconcile(JavaCompositeReconcilingStrategy.java:147)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.initialProcess(MonoReconciler.java:98)
+	at org.eclipse.jdt.internal.ui.text.JavaReconciler.initialProcess(JavaReconciler.java:398)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundWorker.lambda$0(AbstractReconciler.java:237)
+	at org.eclipse.core.runtime.jobs.Job$1.run(Job.java:166)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:39.377
+!MESSAGE 14:39:39.140 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/ComplaintServiceApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:39.409
+!MESSAGE 14:39:39.408 [pool-3-thread-10] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/ComplaintServiceApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:39.417
+!MESSAGE 14:39:39.417 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/ComplaintServiceApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:39.429
+!MESSAGE 14:39:39.428 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/ComplaintServiceApplication.java done in 291ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:40.838
+!MESSAGE 14:39:40.837 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/client/AssignmentClient.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:40.842
+!MESSAGE 14:39:40.839 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/client/AssignmentClient.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:40.879
+!MESSAGE 14:39:40.875 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/client/AssignmentClient.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:40.884
+!MESSAGE 14:39:40.882 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/client/AssignmentClient.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:41.317
+!MESSAGE 14:39:41.306 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/client/AssignmentClient.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:44.399
+!MESSAGE 14:39:44.398 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/controller/ComplaintController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:44.400
+!MESSAGE 14:39:44.398 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/controller/ComplaintController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:44.441
+!MESSAGE 14:39:44.440 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/controller/ComplaintController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:44.454
+!MESSAGE 14:39:44.450 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/controller/ComplaintController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:44.465
+!MESSAGE 14:39:44.458 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/controller/ComplaintController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 14:39:44.848
+!MESSAGE 14:39:44.475 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/controller/ComplaintController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:05:42.697
+!MESSAGE 15:05:42.696 [pool-3-thread-18] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/security/JwtGlobalFilter.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:05:42.698
+!MESSAGE 15:05:42.697 [pool-3-thread-17] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/security/JwtGlobalFilter.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:05:42.699
+!MESSAGE 15:05:42.697 [pool-3-thread-17] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/security/JwtGlobalFilter.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:06:38.968
+!MESSAGE 15:05:42.860 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/security/JwtGlobalFilter.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:06:38.970
+!MESSAGE 15:06:38.959 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/config/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:06:39.515
+!MESSAGE 15:06:39.515 [pool-3-thread-18] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/config/CorsConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:31:44.196
+!MESSAGE 15:19:58.407 [pool-5-thread-4] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/security/JwtGlobalFilter.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:31:44.197
+!MESSAGE 15:31:44.162 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/controller/ComplaintController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:31:44.246
+!MESSAGE 15:31:44.204 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/api-gateway/src/main/java/com/resolvenow/gateway/ApiGatewayApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:31:44.247
+!MESSAGE 15:31:44.246 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - Closed: file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/ComplaintServiceApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-09-21 15:31:44.282
+!MESSAGE 15:31:44.252 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/Documents/workspace-spring-tools-for-eclipse-5.0.0.RELEASE/SOA%20Project/complaint-service/src/main/java/com/resolvenow/complaint/client/AssignmentClient.java

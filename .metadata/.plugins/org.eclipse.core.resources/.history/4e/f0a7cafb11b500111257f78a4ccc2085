@@ -1,0 +1,5 @@
+package com.resolvenow.auth.dto;
+
+public class SignupRequest {
+
+}

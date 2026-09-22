@@ -1,0 +1,5 @@
+package com.resolvenow.gateway.controller;
+
+public record LoginRequest() {
+
+}

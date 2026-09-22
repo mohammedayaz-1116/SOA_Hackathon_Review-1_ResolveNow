@@ -1,0 +1,5 @@
+package com.resolvenow.gateway.config;
+
+public class CorsConfig {
+
+}

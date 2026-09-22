@@ -1,0 +1,5 @@
+package com.resolvenow.assignment.client;
+
+public interface NotificationClient {
+
+}
