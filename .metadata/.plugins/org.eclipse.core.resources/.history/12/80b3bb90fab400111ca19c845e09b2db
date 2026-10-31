@@ -1,5 +1,0 @@
-package com.resolvenow.gateway.security;
-
-public class JwtService {
-
-}

@@ -1,5 +1,0 @@
-package com.resolvenow.auth.config;
-
-public class SecurityConfig {
-
-}

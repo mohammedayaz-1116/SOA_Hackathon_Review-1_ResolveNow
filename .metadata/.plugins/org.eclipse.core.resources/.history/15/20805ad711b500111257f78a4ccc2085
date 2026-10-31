@@ -1,5 +1,0 @@
-package com.resolvenow.auth.repo;
-
-public interface UserRepository {
-
-}
